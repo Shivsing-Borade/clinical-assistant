@@ -10,10 +10,16 @@ A voice-enabled, citation-grounded Retrieval-Augmented Generation (RAG) assistan
 ## Screenshots
 
  
-![Chat & Voice Interface](https://github.com/Shivsing-Borade/clinical-assistant/blob/40c997f8a5ed95022b60f47c8dc50b4c52edfc11/Screenshot%202026-12-07%20233037.png)
-![Clinical Guidance Card with Citations](https://github.com/Shivsing-Borade/clinical-assistant/blob/40c997f8a5ed95022b60f47c8dc50b4c52edfc11/Screenshot%202026-12-07%20233016.png)
- 
-
+<table>
+  <tr>
+    <td width="50%">
+      <img src="https://github.com/Shivsing-Borade/clinical-assistant/blob/40c997f8a5ed95022b60f47c8dc50b4c52edfc11/Screenshot%202026-12-07%20233016.png" width="100%" alt="Clinical Guidance Card with Citations">
+    </td>
+    <td width="50%">
+      <img src="https://github.com/Shivsing-Borade/clinical-assistant/blob/40c997f8a5ed95022b60f47c8dc50b4c52edfc11/Screenshot%202026-12-07%20233037.png" width="100%" alt="Chat and Voice Interface">
+    </td>
+  </tr>
+</table>
  
 
 ---
