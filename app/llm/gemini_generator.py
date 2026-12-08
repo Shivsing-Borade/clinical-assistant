@@ -43,7 +43,7 @@ class GeminiGenerator:
             "and set clinician_review_required=True.\n"
             "3. Every clinical claim must be linked to a chunk_id in cited_chunk_ids.\n"
             "4. DO NOT invent doses, thresholds, recommendations, or clinical facts.\n"
-            "5. Keep the answer spoken-style, concise (max 40 words).\n\n"
+            "5. Keep the answer spoken-style, concise (max 100 words).\n\n"
             f"CONVERSATION HISTORY:\n{history_text}\n\n"
             f"EVIDENCE:\n{context_text}\n\n"
             f"QUESTION:\n{query}\n"
